@@ -4,6 +4,7 @@
 // @version      1.0.0
 // @description  Top-nav button that toggles FrankerFaceZ's "Enable the compressor by default"
 // @author       vexxowo
+// @icon         https://www.google.com/s2/favicons?sz=64&domain=frankerfacez.com
 // @match        https://www.twitch.tv/*
 // @grant        unsafeWindow
 // @run-at       document-idle
