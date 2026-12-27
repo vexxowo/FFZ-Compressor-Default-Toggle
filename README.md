@@ -17,7 +17,7 @@ A userscript that adds a button to Twitch’s top bar for toggling [FrankerFaceZ
 ## Installation
 
 1. Install a userscript manager.
-2. Open [ffz-compressor-toggle.user.js](../../raw/main/ffz-compressor-toggle.user.js) and confirm the installation.
+2. Open [ffz-compressor-toggle.user.js](https://raw.githubusercontent.com/vexxowo/FFZ-Compressor-Default-Toggle/main/ffz-compressor-toggle.user.js) and confirm the installation.
 3. Reload Twitch. The button can take a few seconds to appear while FFZ loads.
 
 ## Usage
