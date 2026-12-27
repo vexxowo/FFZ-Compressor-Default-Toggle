@@ -9,8 +9,8 @@
 // @grant        unsafeWindow
 // @run-at       document-idle
 // @license      MIT
-// @updateURL    https://raw.githubusercontent.com/vexxowo/FFZ-Compressor-Default-Toggle/refs/heads/main/ffz-compressor-toggle.user.js
-// @downloadURL  https://raw.githubusercontent.com/vexxowo/FFZ-Compressor-Default-Toggle/refs/heads/main/ffz-compressor-toggle.user.js
+// @updateURL    https://raw.githubusercontent.com/vexxowo/FFZ-Compressor-Default-Toggle/main/ffz-compressor-toggle.user.js
+// @downloadURL  https://raw.githubusercontent.com/vexxowo/FFZ-Compressor-Default-Toggle/main/ffz-compressor-toggle.user.js
 // ==/UserScript==
 
 (() => {
